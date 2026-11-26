@@ -72,7 +72,7 @@ function Navbar() {
                         );
                     })}
                     <a
-                        href="/CV-Juan-Manuel-Santa.pdf"
+                        href={`${import.meta.env.BASE_URL}CV-Juan-Manuel-Santa.pdf`}
                         download="CV-Juan-Manuel-Santa.pdf"
                         className="bg-cyan-500 hover:bg-cyan-600 text-white ml-20 py-2 px-4 text-sm rounded-md transition-colors duration-300 cursor-pointer"
                     >
@@ -130,7 +130,7 @@ function Navbar() {
                         );
                     })}
                     <a
-                        href="/CV-Juan-Manuel-Santa.pdf"
+                        href={`${import.meta.env.BASE_URL}CV-Juan-Manuel-Santa.pdf`}
                         download="CV-Juan-Manuel-Santa.pdf"
                         onClick={handleMenuClick}
                         className="mt-2 flex items-center justify-center rounded-md bg-cyan-500 px-3 py-2 text-sm font-medium text-white transition-colors duration-300 hover:bg-cyan-600"
