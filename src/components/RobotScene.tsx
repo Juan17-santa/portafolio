@@ -5,7 +5,8 @@ import { Canvas, useFrame } from "@react-three/fiber";
 import { useGLTF, Float, Center, Environment, Html, useProgress } from "@react-three/drei";
 import { useInView, useReducedMotion } from "motion/react";
 
-const MODEL_PATH = "/models/robot.glb";
+// RUTA DINÁMICA PARA QUE FUNCIONE EN LOCAL Y EN GITHUB PAGES
+const MODEL_PATH = `${import.meta.env.BASE_URL}models/robot.glb`;
 
 function Robot({ still }: { still: boolean }) {
   const robotRef = useRef<THREE.Group>(null);
