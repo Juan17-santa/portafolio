@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+}
+
+body {
+    margin: 0;
+    background-color: #0b1120;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+canvas {
+    display: block;
+}
+
+section[id] {
+    scroll-margin-top: 0;
+    border-top: 1px solid rgb(148 163 184 / 12%);
+}
+
+::selection {
+    background-color: #06b6d4;
+    color: #0b1120;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
